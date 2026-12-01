@@ -19,14 +19,14 @@
 %H = ([hH])
 %L = (long|short|narrow)
 %M = (British|Irish)
-%N = (gregorian|generic|buddhist|chinese|coptic|dangi|ethiopic|hebrew|indian|islamic|japanese|persian|roc|iso8601)
+%N = (gregorian|generic|buddhist|chinese|coptic|dangi|ethiopic|frrev|hebrew|indian|islamic|japanese|persian|roc|iso8601)
 # calendar systems that should use Gregorian months (just Gregorian)
 # We don't list roc, etc here because their months are hidden.
 %G = (gregorian)
 # all others use M## form months.
-%O = (chinese|coptic|dangi|ethiopic|hebrew|indian|islamic|persian)
+%O = (chinese|coptic|dangi|ethiopic|frrev|hebrew|indian|islamic|persian)
 %P = (future|past)
-%R = (gregorian|buddhist|coptic|ethiopic|hebrew|indian|islamic|japanese|persian|roc)
+%R = (gregorian|buddhist|coptic|ethiopic|frrev|hebrew|indian|islamic|japanese|persian|roc)
 # Calendars in the data, but not in SurveyTool
 %hiddenCalendars = (ethiopic-amete-alem|islamic-civil|islamic-tbla|islamic-umalqura|islamic-rgsa)
 %S = ([^/]*+)

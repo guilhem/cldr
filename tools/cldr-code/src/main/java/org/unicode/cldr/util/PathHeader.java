@@ -216,6 +216,7 @@ public class PathHeader implements Comparable<PathHeader> {
         Coptic(SectionId.DateTime),
         Dangi(SectionId.DateTime),
         Ethiopic(SectionId.DateTime),
+        French_Republican(SectionId.DateTime, "French Republican"),
         Hebrew(SectionId.DateTime),
         Indian(SectionId.DateTime),
         Islamic(SectionId.DateTime),
@@ -1309,6 +1310,7 @@ public class PathHeader implements Comparable<PathHeader> {
                         final Map<String, String> fixNames =
                                 Builder.with(new HashMap<String, String>())
                                         .put("islamicc", "Islamic Civil")
+                                        .put("frrev", "French Republican")
                                         .put("roc", "Minguo")
                                         .put("Ethioaa", "Ethiopic Amete Alem")
                                         .put("Gregory", "Gregorian")

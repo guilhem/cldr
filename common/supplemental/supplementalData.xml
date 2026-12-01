@@ -4453,6 +4453,12 @@ XXX Code for transations where no currency is involved
               <era type="1" start="284-08-29" code="am"/> <!-- Anno Martyrum -->
           </eras>
         </calendar>
+        <calendar type="frrev">
+          <calendarSystem type="solar"/>
+          <eras>
+              <era type="0" start="1792-09-22" code="republic"/>
+          </eras>
+        </calendar>
         <calendar type="persian">
           <calendarSystem type="solar"/>
           <eras>

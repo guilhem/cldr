@@ -16,6 +16,7 @@ For terms of use, see http://www.unicode.org/copyright.html
             <type name="dangi" description="Traditional Korean calendar" since="22.1"/>
             <type name="ethioaa" description="Ethiopic calendar, Amete Alem (epoch approx. 5493 B.C.E)" alias="ethiopic-amete-alem"/>
             <type name="ethiopic" description="Ethiopic calendar, Amete Mihret (epoch approx, 8 C.E.)"/>
+            <type name="frrev" description="French Republican calendar, Paris autumnal equinox" since="50"/>
             <type name="gregory" description="Gregorian calendar" alias="gregorian"/>
             <type name="hebrew" description="Traditional Hebrew calendar"/>
             <type name="indian" description="Indian calendar"/>

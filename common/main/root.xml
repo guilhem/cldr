@@ -807,6 +807,88 @@ Warnings: All cp values have U+FE0F characters removed. See /annotationsDerived/
 			<calendar type="ethiopic-amete-alem">
 				<alias source="locale" path="../calendar[@type='ethiopic']"/>
 			</calendar>
+			<calendar type="frrev">
+				<months>
+					<monthContext type="format">
+						<monthWidth type="abbreviated">
+							<alias source="locale" path="../monthWidth[@type='wide']"/>
+						</monthWidth>
+						<monthWidth type="narrow">
+							<alias source="locale" path="../../monthContext[@type='stand-alone']/monthWidth[@type='narrow']"/>
+						</monthWidth>
+						<monthWidth type="wide">
+							<month type="1">Vendémiaire</month>
+							<month type="2">Brumaire</month>
+							<month type="3">Frimaire</month>
+							<month type="4">Nivôse</month>
+							<month type="5">Pluviôse</month>
+							<month type="6">Ventôse</month>
+							<month type="7">Germinal</month>
+							<month type="8">Floréal</month>
+							<month type="9">Prairial</month>
+							<month type="10">Messidor</month>
+							<month type="11">Thermidor</month>
+							<month type="12">Fructidor</month>
+							<month type="13">Complementary Day</month>
+						</monthWidth>
+					</monthContext>
+					<monthContext type="stand-alone">
+						<monthWidth type="abbreviated">
+							<alias source="locale" path="../../monthContext[@type='format']/monthWidth[@type='abbreviated']"/>
+						</monthWidth>
+						<monthWidth type="narrow">
+							<month type="1">1</month>
+							<month type="2">2</month>
+							<month type="3">3</month>
+							<month type="4">4</month>
+							<month type="5">5</month>
+							<month type="6">6</month>
+							<month type="7">7</month>
+							<month type="8">8</month>
+							<month type="9">9</month>
+							<month type="10">10</month>
+							<month type="11">11</month>
+							<month type="12">12</month>
+							<month type="13">13</month>
+						</monthWidth>
+						<monthWidth type="wide">
+							<alias source="locale" path="../../monthContext[@type='format']/monthWidth[@type='wide']"/>
+						</monthWidth>
+					</monthContext>
+				</months>
+				<dayOfMonths>
+					<alias source="locale" path="../../calendar[@type='gregorian']/dayOfMonths"/>
+				</dayOfMonths>
+				<days>
+					<alias source="locale" path="../../calendar[@type='gregorian']/days"/>
+				</days>
+				<quarters>
+					<alias source="locale" path="../../calendar[@type='gregorian']/quarters"/>
+				</quarters>
+				<dayPeriods>
+					<alias source="locale" path="../../calendar[@type='gregorian']/dayPeriods"/>
+				</dayPeriods>
+				<eras>
+					<eraNames>
+						<era type="0">French Republic</era>
+					</eraNames>
+					<eraAbbr>
+						<era type="0">Year</era>
+					</eraAbbr>
+					<eraNarrow>
+						<alias source="locale" path="../eraAbbr"/>
+					</eraNarrow>
+				</eras>
+				<dateFormats>
+					<alias source="locale" path="../../calendar[@type='generic']/dateFormats"/>
+				</dateFormats>
+				<timeFormats>
+					<alias source="locale" path="../../calendar[@type='gregorian']/timeFormats"/>
+				</timeFormats>
+				<dateTimeFormats>
+					<alias source="locale" path="../../calendar[@type='generic']/dateTimeFormats"/>
+				</dateTimeFormats>
+			</calendar>
 			<calendar type="generic">
 				<months>
 					<monthContext type="format">
