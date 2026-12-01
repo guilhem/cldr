@@ -6,7 +6,7 @@ title: French decimal time as an optional regional preference
 
 Could CLDR and ICU support formatting and parsing French Revolutionary decimal time independently of the date calendar? A reader could keep Gregorian dates and read noon as `5:00`, or select Republican dates and continue reading noon as `12:00`. This is a user preference available in any region. We propose leaving each locale's existing defaults in place.
 
-ICU-6003 asked for both formatting and parsing. A 2007 comment questioned the modern use of the Republican calendar, and ICU closed the ticket as “Won't Fix”. We would welcome a separate assessment of the clock. A Perl DateTime module already accepts decimal clock input, and a W3C OWL-Time discussion records another implementation using the same subdivisions. [ICU-6003](https://unicode-org.atlassian.net/browse/ICU-6003) · [Perl DateTime documentation](https://metacpan.org/pod/DateTime::Calendar::FrenchRevolutionary#Constructors) · [OWL-Time discussion](https://github.com/w3c/sdw-time/issues/50)
+ICU-6003 asked for both formatting and parsing. A 2007 comment questioned the modern use of the Republican calendar, and ICU closed the ticket as “Won't Fix”. In June 2026 a By My Watch user specifically requested an optional decimal clock alongside the Republican date. A Perl DateTime module already accepts decimal clock input. We would welcome a separate assessment of the clock. [ICU-6003](https://unicode-org.atlassian.net/browse/ICU-6003) · [By My Watch request](https://github.com/leoherzog/bymywatch/issues/10) · [Perl DateTime documentation](https://metacpan.org/pod/DateTime::Calendar::FrenchRevolutionary#Constructors)
 
 ## Formatting and parsing
 
