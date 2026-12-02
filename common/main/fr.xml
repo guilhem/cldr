@@ -1383,6 +1383,8 @@ Warnings: All cp values have U+FE0F characters removed. See /annotationsDerived/
 			<type key="calendar" type="ethiopic" scope="core">éthiopien</type>
 			<type key="calendar" type="ethiopic-amete-alem">calendrier éthiopien Amete Alem</type>
 			<type key="calendar" type="ethiopic-amete-alem" scope="core">éthiopien Amete Alem</type>
+			<type key="calendar" type="frrev">calendrier républicain français</type>
+			<type key="calendar" type="frrev" scope="core">républicain français</type>
 			<type key="calendar" type="gregorian">calendrier grégorien</type>
 			<type key="calendar" type="gregorian" scope="core">grégorien</type>
 			<type key="calendar" type="hebrew">calendrier hébraïque</type>
@@ -2710,6 +2712,175 @@ Warnings: All cp values have U+FE0F characters removed. See /annotationsDerived/
 							<greatestDifference id="B" draft="unconfirmed">↑↑↑</greatestDifference>
 							<greatestDifference id="h" draft="unconfirmed">h:mm–h:mm B</greatestDifference>
 							<greatestDifference id="m" draft="unconfirmed">h:mm–h:mm B</greatestDifference>
+						</intervalFormatItem>
+					</intervalFormats>
+				</dateTimeFormats>
+			</calendar>
+			<calendar type="frrev">
+				<months>
+					<monthContext type="format">
+						<monthWidth type="wide">
+							<month type="1">vendémiaire</month>
+							<month type="2">brumaire</month>
+							<month type="3">frimaire</month>
+							<month type="4">nivôse</month>
+							<month type="5">pluviôse</month>
+							<month type="6">ventôse</month>
+							<month type="7">germinal</month>
+							<month type="8">floréal</month>
+							<month type="9">prairial</month>
+							<month type="10">messidor</month>
+							<month type="11">thermidor</month>
+							<month type="12">fructidor</month>
+							<month type="13">sans-culottide</month>
+						</monthWidth>
+					</monthContext>
+					<monthContext type="stand-alone">
+						<monthWidth type="wide">
+							<month type="1">vendémiaire</month>
+							<month type="2">brumaire</month>
+							<month type="3">frimaire</month>
+							<month type="4">nivôse</month>
+							<month type="5">pluviôse</month>
+							<month type="6">ventôse</month>
+							<month type="7">germinal</month>
+							<month type="8">floréal</month>
+							<month type="9">prairial</month>
+							<month type="10">messidor</month>
+							<month type="11">thermidor</month>
+							<month type="12">fructidor</month>
+							<month type="13">jours complémentaires</month>
+						</monthWidth>
+					</monthContext>
+				</months>
+				<eras>
+					<eraNames>
+						<era type="0">République française</era>
+					</eraNames>
+					<eraAbbr>
+						<era type="0">an</era>
+					</eraAbbr>
+				</eras>
+				<dateFormats>
+					<dateFormatLength type="full">
+						<dateFormat>
+							<pattern>EEEE d MMMM G y</pattern>
+						</dateFormat>
+					</dateFormatLength>
+					<dateFormatLength type="long">
+						<dateFormat>
+							<pattern>d MMMM G y</pattern>
+						</dateFormat>
+					</dateFormatLength>
+					<dateFormatLength type="medium">
+						<dateFormat>
+							<pattern>d MMM G y</pattern>
+						</dateFormat>
+					</dateFormatLength>
+					<dateFormatLength type="short">
+						<dateFormat>
+							<pattern>dd/MM/GGGGG y</pattern>
+						</dateFormat>
+					</dateFormatLength>
+				</dateFormats>
+				<dateTimeFormats>
+					<availableFormats>
+						<dateFormatItem id="Gy">G y</dateFormatItem>
+						<dateFormatItem id="GyM">M/G y</dateFormatItem>
+						<dateFormatItem id="GyMd">dd/MM/GGGGG y</dateFormatItem>
+						<dateFormatItem id="GyMEd">E d/M/G y</dateFormatItem>
+						<dateFormatItem id="GyMMM">MMM G y</dateFormatItem>
+						<dateFormatItem id="GyMMMd">d MMM G y</dateFormatItem>
+						<dateFormatItem id="GyMMMddd">ddd MMM G y</dateFormatItem>
+						<dateFormatItem id="GyMMMEd">E d MMM G y</dateFormatItem>
+						<dateFormatItem id="GyMMMEddd">E ddd MMM G y</dateFormatItem>
+						<dateFormatItem id="y">G y</dateFormatItem>
+						<dateFormatItem id="yyyy">G y</dateFormatItem>
+						<dateFormatItem id="yyyyM">MM/GGGGG y</dateFormatItem>
+						<dateFormatItem id="yyyyMd">dd/MM/GGGGG y</dateFormatItem>
+						<dateFormatItem id="yyyyMEd">E dd/MM/GGGGG y</dateFormatItem>
+						<dateFormatItem id="yyyyMMM">MMM G y</dateFormatItem>
+						<dateFormatItem id="yyyyMMMd">d MMM G y</dateFormatItem>
+						<dateFormatItem id="yyyyMMMddd">ddd MMM G y</dateFormatItem>
+						<dateFormatItem id="yyyyMMMEd">E d MMM G y</dateFormatItem>
+						<dateFormatItem id="yyyyMMMEddd">E ddd MMM G y</dateFormatItem>
+						<dateFormatItem id="yyyyMMMM">MMMM G y</dateFormatItem>
+						<dateFormatItem id="yyyyQQQ">QQQ G y</dateFormatItem>
+						<dateFormatItem id="yyyyQQQQ">QQQQ G y</dateFormatItem>
+					</availableFormats>
+					<intervalFormats>
+						<intervalFormatItem id="Gy">
+							<greatestDifference id="G">G y 'à' G y</greatestDifference>
+							<greatestDifference id="y">G y–G y</greatestDifference>
+						</intervalFormatItem>
+						<intervalFormatItem id="GyM">
+							<greatestDifference id="G">M/G y 'à' M/G y</greatestDifference>
+							<greatestDifference id="M">M–M/G y</greatestDifference>
+							<greatestDifference id="y">M/G y 'à' M/G y</greatestDifference>
+						</intervalFormatItem>
+						<intervalFormatItem id="GyMd">
+							<greatestDifference id="d">d–d/M/G y</greatestDifference>
+							<greatestDifference id="G">d/M/G y 'à' d/M/G y</greatestDifference>
+							<greatestDifference id="M">d/M 'à' d/M/G y</greatestDifference>
+							<greatestDifference id="y">d/M/G y 'à' d/M/G y</greatestDifference>
+						</intervalFormatItem>
+						<intervalFormatItem id="GyMEd">
+							<greatestDifference id="d">E d 'à' E d/M/G y</greatestDifference>
+							<greatestDifference id="G">E d/M/G y 'à' E d/M/G y</greatestDifference>
+							<greatestDifference id="M">E d/M 'à' E d/M/G y</greatestDifference>
+							<greatestDifference id="y">E d/M/G y 'à' E d/M/G y</greatestDifference>
+						</intervalFormatItem>
+						<intervalFormatItem id="GyMMM">
+							<greatestDifference id="G">MMM G y 'à' MMM G y</greatestDifference>
+							<greatestDifference id="M">MMM 'à' MMM G y</greatestDifference>
+							<greatestDifference id="y">MMM G y 'à' MMM G y</greatestDifference>
+						</intervalFormatItem>
+						<intervalFormatItem id="GyMMMd">
+							<greatestDifference id="d">d–d MMM G y</greatestDifference>
+							<greatestDifference id="G">d MMM G y 'à' d MMM G y</greatestDifference>
+							<greatestDifference id="M">d MMM 'à' d MMM G y</greatestDifference>
+							<greatestDifference id="y">d MMM G y 'à' d MMM G y</greatestDifference>
+						</intervalFormatItem>
+						<intervalFormatItem id="GyMMMEd">
+							<greatestDifference id="d">E d 'à' E d MMM G y</greatestDifference>
+							<greatestDifference id="G">E d MMM G y 'à' E d MMM G y</greatestDifference>
+							<greatestDifference id="M">E d MMM 'à' E d MMM G y</greatestDifference>
+							<greatestDifference id="y">E d MMM G y 'à' E d MMM G y</greatestDifference>
+						</intervalFormatItem>
+						<intervalFormatItem id="y">
+							<greatestDifference id="y">G y – G y</greatestDifference>
+						</intervalFormatItem>
+						<intervalFormatItem id="yM">
+							<greatestDifference id="M">MM/G y – MM/G y</greatestDifference>
+							<greatestDifference id="y">M/G y – M/G y</greatestDifference>
+						</intervalFormatItem>
+						<intervalFormatItem id="yMd">
+							<greatestDifference id="d">d/M/G y – d/M/G y</greatestDifference>
+							<greatestDifference id="M">d/M/G y – d/M/G y</greatestDifference>
+							<greatestDifference id="y">dd/MM/G y – dd/MM/G y</greatestDifference>
+						</intervalFormatItem>
+						<intervalFormatItem id="yMEd">
+							<greatestDifference id="d">E dd/MM/G y – E dd/MM/G y</greatestDifference>
+							<greatestDifference id="M">E dd/MM/G y – E dd/MM/G y</greatestDifference>
+							<greatestDifference id="y">E dd/MM/G y – E dd/MM/G y</greatestDifference>
+						</intervalFormatItem>
+						<intervalFormatItem id="yMMM">
+							<greatestDifference id="M">MMM–MMM G y</greatestDifference>
+							<greatestDifference id="y">MMM G y – MMM G y</greatestDifference>
+						</intervalFormatItem>
+						<intervalFormatItem id="yMMMd">
+							<greatestDifference id="d">d–d MMM G y</greatestDifference>
+							<greatestDifference id="M">d MMM – d MMM G y</greatestDifference>
+							<greatestDifference id="y">d MMM G y – d MMM G y</greatestDifference>
+						</intervalFormatItem>
+						<intervalFormatItem id="yMMMEd">
+							<greatestDifference id="d">E d – E d MMM G y</greatestDifference>
+							<greatestDifference id="M">E d MMM – E d MMM G y</greatestDifference>
+							<greatestDifference id="y">E d MMM G y – E d MMM G y</greatestDifference>
+						</intervalFormatItem>
+						<intervalFormatItem id="yMMMM">
+							<greatestDifference id="M">MMMM – MMMM G y</greatestDifference>
+							<greatestDifference id="y">MMMM G y – MMMM G y</greatestDifference>
 						</intervalFormatItem>
 					</intervalFormats>
 				</dateTimeFormats>

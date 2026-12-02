@@ -119,7 +119,7 @@ public class LogicalGrouping {
             ImmutableList.of("sun", "mon", "tue", "wed", "thu", "fri", "sat");
 
     public static final ImmutableSet<String> calendarsWith13Months =
-            ImmutableSet.of("coptic", "ethiopic", "hebrew");
+            ImmutableSet.of("coptic", "ethiopic", "frrev", "hebrew");
     public static final ImmutableSet<String> compactDecimalFormatLengths =
             ImmutableSet.of("short", "long");
     private static final ImmutableSet<String> ampm = ImmutableSet.of("am", "pm");
