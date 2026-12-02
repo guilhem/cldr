@@ -2737,6 +2737,18 @@ Warnings: All cp values have U+FE0F characters removed. See /annotationsDerived/
 					</monthContext>
 					<monthContext type="stand-alone">
 						<monthWidth type="wide">
+							<month type="1">vendémiaire</month>
+							<month type="2">brumaire</month>
+							<month type="3">frimaire</month>
+							<month type="4">nivôse</month>
+							<month type="5">pluviôse</month>
+							<month type="6">ventôse</month>
+							<month type="7">germinal</month>
+							<month type="8">floréal</month>
+							<month type="9">prairial</month>
+							<month type="10">messidor</month>
+							<month type="11">thermidor</month>
+							<month type="12">fructidor</month>
 							<month type="13">jours complémentaires</month>
 						</monthWidth>
 					</monthContext>

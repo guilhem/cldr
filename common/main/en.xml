@@ -2188,6 +2188,18 @@ annotations.
 				<months>
 					<monthContext type="stand-alone">
 						<monthWidth type="wide">
+							<month type="1">Vendémiaire</month>
+							<month type="2">Brumaire</month>
+							<month type="3">Frimaire</month>
+							<month type="4">Nivôse</month>
+							<month type="5">Pluviôse</month>
+							<month type="6">Ventôse</month>
+							<month type="7">Germinal</month>
+							<month type="8">Floréal</month>
+							<month type="9">Prairial</month>
+							<month type="10">Messidor</month>
+							<month type="11">Thermidor</month>
+							<month type="12">Fructidor</month>
 							<month type="13">Complementary Days</month>
 						</monthWidth>
 					</monthContext>
